@@ -11,7 +11,7 @@ Free web app that turns your ADIF log into custom electronic QSL cards, looks up
 **Try it now: [qslgen.hk4q.net](https://qslgen.hk4q.net/)** — no account, no install.
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://assets.zyrosite.com/TbT7kBXb1ry5aaj6/screen-dark-LV9AGFwHCyxBzzNs.png">
+<source media="(prefers-color-scheme: dark)" srcset="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/TbT7kBXb1ry5aaj6/screen-dark-Ohf7caEnSiE4Ee64.png">
   <img src="https://assets.zyrosite.com/TbT7kBXb1ry5aaj6/screen-light-XKk5kPE6aGytmNwP.png" alt="Turn your ADIF log into customized electronic QSL cards, enrich contacts with QRZ.com and send them by Gmail." >
 </picture>
 
